@@ -1,0 +1,8 @@
+Security Policy Memo
+
+Classification: Internal
+Topic: Uploaded document handling
+
+All uploaded documents must be stored outside the public frontend directory. File names must be sanitized and random document identifiers must be used for storage. API responses must not expose local file paths. Retrieval answers must include page citations and should refuse to answer when no relevant context exists.
+
+Operational rule: documents containing medical, financial, passport, Aadhaar, salary or bank account data are treated as restricted.

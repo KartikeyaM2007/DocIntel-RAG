@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+.env.local
+
+# Runtime data
+backend/data/uploads/*
+backend/data/pages/*
+backend/data/chroma/*
+backend/data/app.db
+backend/data/*.db
+backend/data/**/*.sqlite3
+backend/data/**/*.bin
+!backend/data/uploads/.gitkeep
+!backend/data/pages/.gitkeep
+!backend/data/chroma/.gitkeep
+
+# Tool/cache output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
